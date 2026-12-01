@@ -43,12 +43,13 @@ The three levers that reduce it, in order of effect: prompt caching, because cac
 
 ## Notes
 
-- Prices verified 25 November 2026 against each provider's own pricing page.
+- Prices verified 1 December 2026 against each provider's own pricing page.
 - Cache-hit rates are taken from each provider's published price. Most are 90% off input. The range runs from 75% off (Grok 4.6 and 4.7) to 98% off (DeepSeek V4.1 Flash), and the default model, Claude Sonnet 5.5, is 95% off.
-- GPT-5.6 Sol's $4/$20 is promotional, described by OpenAI as available until 30 November 2026. No successor rate is published.
+- GPT-5.6 Sol's promotional $4/$20 ended on 30 November 2026. OpenAI now lists $5/$30.
 - Claude Sonnet 5's $2/$10 was announced as introductory through 31 August 2026. Anthropic cancelled the scheduled increase to $3/$15 and $2/$10 is now the standard rate.
-- Gemini 4 Argon and Gemini 4 Carbon are on an introductory rate of $2/$10 through 30 November 2026 and double to $4/$20 on 1 December 2026.
+- Gemini 4 Argon and Gemini 4 Carbon moved from the introductory $2/$10 to $4/$20 on 1 December 2026.
 - Gemini 3.6 Flash, 3.7 Flash and 3.8 Flash are on promotional rates of $0.75/$3.75 through 31 December 2026 and double on 1 January 2027.
+- Gemini 2.5 Pro requests are routed to Gemini 3.8 Flash and billed at its rates from 1 December 2026.
 - A Runs that complete the task slider (default 100%) shows cost per completed task: the cost of one run divided by the success rate, with failed runs still billed. Monthly spend and the per-model table stay per run.
 - The model table reports the spread between the cheapest and priciest model that fits the workload.
 - An optional panel compares the cost of one run with a person doing the same task, from minutes per task and a loaded hourly cost that the user enters. It reports the monthly saving and a break-even month against a one-time setup cost. It assumes every run completes the task and excludes review time and upkeep. No salary benchmark is built in.
