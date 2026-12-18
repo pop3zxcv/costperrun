@@ -25,7 +25,7 @@ const MODELS=[
  {id:"gemini-4-neon",p:"Google",    n:"Gemini 4 Neon",   i:3.00,  c:0.15,   o:15.00, w:1048576},
  {id:"gemini-4-carbon",p:"Google",  n:"Gemini 4 Carbon", i:4.00,  c:0.20,   o:20.00, w:1048576},
  {id:"gemini-4-hydrogen",p:"Google",n:"Gemini 4 Hydrogen",i:1.50, c:0.075,  o:7.50, w:1048576},
- {id:"gemini-4-argon",p:"Google",   n:"Gemini 4 Argon",  i:4.00,  c:0.20,   o:20.00, w:1048576},
+ {id:"gemini-4-argon",p:"Google",   n:"Gemini 4 Argon (routed to Carbon)",i:4.00,  c:0.20,   o:20.00, w:1048576},
  {id:"gemini-3-1-pro",p:"Google",   n:"Gemini 3.1 Pro",  i:2.00,  c:0.20,   o:12.00, w:1048576},
  {id:"gemini-3-8-fl", p:"Google",   n:"Gemini 3.8 Flash",i:0.75,  c:0.075,  o:3.75, w:1048576},
  {id:"gemini-3-7-fl", p:"Google",   n:"Gemini 3.7 Flash (routed to 3.8)",i:0.75,  c:0.075,  o:3.75, w:1048576},

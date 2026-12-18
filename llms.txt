@@ -43,14 +43,14 @@ The three levers that reduce it, in order of effect: prompt caching, because cac
 
 ## Notes
 
-- Prices verified 14 December 2026 against each provider's own pricing page.
+- Prices verified 18 December 2026 against each provider's own pricing page.
 - Cache-hit rates are taken from each provider's published price. Most are 90% off input. The range runs from 75% off (Grok 4.6 and 4.7) to 98% off (DeepSeek V4.1 Flash), and the default model, Claude Sonnet 5.5, is 95% off.
 - GPT-5.6 Sol's promotional $4/$20 ended on 30 November 2026. OpenAI now lists $5/$30.
 - Claude Sonnet 5's $2/$10 was announced as introductory through 31 August 2026. Anthropic cancelled the scheduled increase to $3/$15 and $2/$10 is now the standard rate.
 - Gemini 4 Argon and Gemini 4 Carbon moved from the introductory $2/$10 to $4/$20 on 1 December 2026.
 - Gemini 3.6 Flash, 3.7 Flash and 3.8 Flash are on promotional rates of $0.75/$3.75 through 31 December 2026 and double on 1 January 2027.
-- GPT-6.3 Astra ($8/$40, same as GPT-6.2 Astra) and Muse Ember 1.1 ($0.07/$0.35, free on Meta's API until 15 December 2026) were added on 12 December 2026.
-- Gemini 4 Argon is deprecated and routes to Gemini 4 Carbon on 15 December 2026, at the same $4/$20.
+- GPT-6.3 Astra ($8/$40, same as GPT-6.2 Astra) and Muse Ember 1.1 ($0.07/$0.35, free on Meta's API until 15 December 2026, standard rate since) were added on 12 December 2026.
+- Gemini 4 Argon is deprecated; since 15 December 2026 Google routes it to Gemini 4 Carbon, at the same $4/$20.
 - Gemini 2.5 Pro requests are routed to Gemini 3.8 Flash and billed at its rates from 1 December 2026.
 - A Runs that complete the task slider (default 100%) shows cost per completed task: the cost of one run divided by the success rate, with failed runs still billed. Monthly spend and the per-model table stay per run.
 - The model table reports the spread between the cheapest and priciest model that fits the workload.
