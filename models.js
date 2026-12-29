@@ -42,6 +42,7 @@ const MODELS=[
  {id:"muse-spark-1-3",p:"Meta",     n:"Muse Spark 1.3",  i:1.25,  c:0.15,   o:4.25, w:1048576},
  {id:"muse-ember-1-1",p:"Meta",     n:"Muse Ember 1.1",  i:0.07,  c:0.002,  o:0.35, w:1048576},
  {id:"muse-ember-1-0",p:"Meta",     n:"Muse Ember 1.0",  i:0.10,  c:0.004,  o:0.50, w:1048576},
+ {id:"kimi-k3-2-flash", p:"Moonshot", n:"Kimi K3.2 Flash", i:0.30,  c:0.006,  o:1.20,  w:1048576},
  {id:"kimi-k3-1-pro", p:"Moonshot", n:"Kimi K3.1 Pro",   i:2.00,  c:0.20,   o:10.00, w:1048576},
  {id:"kimi-k3",       p:"Moonshot", n:"Kimi K3",         i:3.00,  c:0.30,   o:15.00, w:1048576},
  {id:"deepseek-v4-pro",p:"DeepSeek",n:"DeepSeek V4 Pro", i:1.32,  c:0.044,  o:3.96, w:1000000},
